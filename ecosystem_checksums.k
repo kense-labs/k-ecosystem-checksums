@@ -1,7 +1,7 @@
 namespace ecosystem_checksums;
 
 import std;
-import .internal.core;
+import .internal.ecosystem_checksums_core;
 
 struct ChecksumReport {
     ok:               bool = false,
@@ -17,7 +17,7 @@ fn checksums_diagnostic(rc: i64) -> const u8[:] {
 }
 
 fn verify_files(expected: const i64[:], actual: const i64[:], n: i64) -> ChecksumReport {
-    if n <= 0 || n > expected.len || n > actual.len || !core::all_positive(expected, n) {
+    if n <= 0 || n > expected.len || n > actual.len || !ecosystem_checksums_core::all_positive(expected, n) {
         return ChecksumReport { ok: false, rc: 1, .. };
     }
     var mismatched: i64 = 0;

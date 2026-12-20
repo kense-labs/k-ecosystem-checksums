@@ -1,4 +1,4 @@
-namespace core;
+namespace ecosystem_checksums_core;
 
 import std;
 
