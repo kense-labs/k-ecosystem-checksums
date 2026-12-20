@@ -1,0 +1,8 @@
+{
+  "scope": "发布产物文件摘要核对器，逐文件比对预期摘要与实际摘要，发现任一摘要失配或零摘要立即阻断并报告失配数。",
+  "domain": "全匹配、单文件篡改与空摘要清单共 16 组发布摘要核对验证。",
+  "mutant": [
+    "        if expected[i] != actual[i] { mismatched += 1; }",
+    "        if false { mismatched += 1; }"
+  ]
+}
