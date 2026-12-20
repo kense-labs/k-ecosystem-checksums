@@ -1,6 +1,6 @@
 # k-ecosystem-checksums
 
-K1991 · 发布文件摘要核对 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1991 · 发布文件摘要核对 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 发布产物文件摘要核对器，逐文件比对预期摘要与实际摘要，发现任一摘要失配或零摘要立即阻断并报告失配数。
 
@@ -11,7 +11,7 @@ K1991 · 发布文件摘要核对 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE)
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import ecosystem_checksums;`：
 
 ```sh
-k add kense-labs/k-ecosystem-checksums --version "^0.1.0"
+k add kense-labs/k-ecosystem-checksums --version "^0.1.1"
 k lock
 k audit
 ```
