@@ -10,13 +10,13 @@ struct ChecksumReport {
     mismatched_files: i64  = 0,
 }
 
-fn checksums_diagnostic(rc: i64) -> const u8[:] {
+inline fn checksums_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "empty_or_invalid_checksum_manifest"; }
     return "artifact_checksum_mismatch";
 }
 
-fn verify_files(expected: const i64[:], actual: const i64[:], n: i64) -> ChecksumReport {
+inline fn verify_files(expected: const i64[:], actual: const i64[:], n: i64) -> ChecksumReport {
     if n <= 0 || n > expected.len || n > actual.len || !ecosystem_checksums_core::all_positive(expected, n) {
         return ChecksumReport { ok: false, rc: 1, .. };
     }
